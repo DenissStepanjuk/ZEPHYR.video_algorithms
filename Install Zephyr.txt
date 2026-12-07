@@ -1,3 +1,6 @@
+Introduction to Zephyr by DigiKey:
+https://www.youtube.com/playlist?list=PLEBQazB0HUyTmK2zdwhaf8bLwuEaDH-52
+
 Visual Studio Code:
 https://apps.microsoft.com/detail/xp9khm4bk9fz7q?hl=ru&gl=EE&ocid=pdpshare
 
