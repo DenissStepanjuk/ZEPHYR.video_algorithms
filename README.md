@@ -30,3 +30,14 @@
 [![Смотреть видео](https://img.youtube.com/vi/Dhav4x-k12o/0.jpg)](https://www.youtube.com/watch?v=Dhav4x-k12o)
 ## 01_video_server
 [![Смотреть видео](https://img.youtube.com/vi/_DIdjEnOjE0/0.jpg)](https://www.youtube.com/watch?v=_DIdjEnOjE0)
+
+## ESP32 S3 CAM N16R8:
+https://docs.zephyrproject.org/latest/boards/espressif/esp32s3_devkitc/doc/index.html
+https://github.com/zephyrproject-rtos/zephyr/tree/main/boards/espressif/esp32s3_devkitc
+
+## WeAct MiniSTM32H743:
+https://docs.zephyrproject.org/latest/boards/weact/mini_stm32h743/doc/index.html
+https://github.com/zephyrproject-rtos/zephyr/tree/main/boards/weact/mini_stm32h743
+
+## Display:
+https://www.lcdwiki.com/4.0inch_SPI_Module_ST7796
